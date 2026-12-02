@@ -1,11 +1,11 @@
 # Free-Sound-Effects — agent guide
 
-Purpose: a public, dependency-free static site with a catalog of creator-verified CC0 Ogg Vorbis sound effects and a directory of outbound links to free creator resources ("Creator Asset Library"). Status: active, last changed October 2026; its future is Troy's open decision. Machine: either. This repository is public: keep private details, credentials and local evidence out of it.
+Purpose: a public, dependency-free static site with a catalog of creator-verified CC0 Ogg Vorbis sound effects and a directory of outbound links to free creator resources. Naming: repo, package (`free-sound-effects`) and site are "Free Sound Effects"; "Creator Asset Library" is only the title of the resources page. Status: active, last changed October 2026; its future is Troy's open decision. Machine: either. This repository is public: keep private details, credentials and local evidence out of it.
 Branch: master. Commit and push directly; no force-push; no Co-Authored-By trailer; no GitHub Actions.
 
 ## Folder map
 - `index.html`, `app.js`, `style.css`: sound library page (loads `catalog.json`, one shared `Audio` player).
-- `resources.html`, `resources.js`, `resources.css`: Creator Asset Library page (loads `resources.json`). Bump the `?v=` query strings in `resources.html` when you change these files.
+- `resources.html`, `resources.js`, `resources.css`: resources page (loads `resources.json`). Bump the `?v=` query strings in `resources.html` when you change these files.
 - `catalog.json` + `catalog.schema.json`: the 100 hosted sounds. `resources.json` + `resources.schema.json`: outbound links, fonts, 13 directions. `transition-presets.json`: 40 FFmpeg transition recipes.
 - `audio/kenney-interface/`: the hosted `.ogg` files. `licenses/`: retained licence texts. `docs/`: source evidence and guides.
 - `scripts/validate*.mjs`: validators; `scripts/test-*.mjs`: their fixtures and the player/count tests. No dependencies, no build step (Node 20+).
