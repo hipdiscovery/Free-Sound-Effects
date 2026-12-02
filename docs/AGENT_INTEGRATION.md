@@ -1,4 +1,4 @@
-# Using Creator Asset Library with editing agents
+# Using Free Sound Effects with editing agents
 
 This document describes the **current public static files**. It does not assert that any third-party editing plugin is installed, connected or permitted to import these source files automatically.
 

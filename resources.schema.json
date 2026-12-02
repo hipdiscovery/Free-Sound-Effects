@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://hipdiscovery.github.io/Free-Sound-Effects/resources.schema.json",
-  "title": "Creator Asset Library source and art-direction catalog",
+  "title": "Free Sound Effects (Creator Asset Library) source and art-direction catalog",
   "description": "Metadata for outbound licensed resource pages, individual fonts, and creative-direction recipes. This is not an asset-download API or redistribution grant.",
   "type": "object",
   "additionalProperties": false,

@@ -1,4 +1,4 @@
-# Optional CapCut workflow — one consumer of the wider Creator Asset Library
+# Optional CapCut workflow — one consumer of the wider Free Sound Effects site
 
 This is an optional CapCut-specific workflow. The wider creative source directory is editor-agnostic and supports many art directions, including custom graphics and audio. Use this sequence for Shorts/Reels/TikTok built from original gameplay and creator footage:
 

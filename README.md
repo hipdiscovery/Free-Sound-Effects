@@ -1,8 +1,10 @@
-# Creator Asset Library
+# Free Sound Effects
+
+Naming: the repository, package and site are **Free Sound Effects** (`free-sound-effects`); "Creator Asset Library" is only the title of the resources page (`resources.html`).
 
 **A source-checked directory of free creator resources, plus a fully hosted CC0 sound-effects library.** Search, preview and download 100 CC0 interface sound effects, with original creator attribution and a machine-readable catalog.
 
-**[Explore creator resources](resources.html)** · **[Resource catalog](resources.json)** · **[Browse & preview the sound library](https://hipdiscovery.github.io/Free-Sound-Effects/)** · **[JSON catalog](catalog.json)** · **[Join the contribution thread](https://github.com/hipdiscovery/free-sound-effects/issues/1)**
+**[Explore creator resources](resources.html)** · **[Resource catalog](resources.json)** · **[Browse & preview the sound library](https://hipdiscovery.github.io/Free-Sound-Effects/)** · **[JSON catalog](catalog.json)** · **[Join the contribution thread](https://github.com/hipdiscovery/Free-Sound-Effects/issues/1)**
 
 ## Creator resources
 
@@ -41,7 +43,7 @@ Search terms: free sound effects, CC0 audio library, game audio, UI sounds, app 
 
 ## Contribute
 
-Share original recordings or verified CC0 creator sources in the [community thread](https://github.com/hipdiscovery/free-sound-effects/issues/1), submit a sound/request/rights issue, or open a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Each sound needs original-source attribution, explicit redistribution evidence and duplicate checks. Maintainer review is required; public submissions are not automatically imported.
+Share original recordings or verified CC0 creator sources in the [community thread](https://github.com/hipdiscovery/Free-Sound-Effects/issues/1), submit a sound/request/rights issue, or open a pull request. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. Each sound needs original-source attribution, explicit redistribution evidence and duplicate checks. Maintainer review is required; public submissions are not automatically imported.
 
 ## Run locally and validate
 

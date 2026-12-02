@@ -1,6 +1,6 @@
-# Contribute to Creator Asset Library
+# Contribute to Free Sound Effects
 
-Help build a useful free sound effects library for game developers, app developers, video editors and AI coding agents. Share a source in the [community thread](https://github.com/hipdiscovery/free-sound-effects/issues/1), open a sound submission issue, or send a pull request. Contributions are reviewed; an issue is not permission to redistribute a file.
+Help build a useful free sound effects library for game developers, app developers, video editors and AI coding agents. Share a source in the [community thread](https://github.com/hipdiscovery/Free-Sound-Effects/issues/1), open a sound submission issue, or send a pull request. Contributions are reviewed; an issue is not permission to redistribute a file.
 
 ## Suggesting creator resources
 
