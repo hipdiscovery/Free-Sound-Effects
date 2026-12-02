@@ -7,7 +7,7 @@ const directionCards = $("#res-direction-cards"), directionNext = $("#res-next-d
 const directionBanner = $("#res-active-direction"), directionTitle = $("#res-active-title");
 const empty = $("#res-empty");
 const filterButtons = [...document.querySelectorAll("[data-filter]")];
-const categories = new Set(["All", "Audio", "Video", "Motion", "Images", "Graphics", "Fonts", "Tools", "Planning", "Business"]);
+const categories = new Set(["All", "Audio", "Video", "Motion", "Images", "Graphics", "Fonts", "Tools"]);
 let catalog = null, category = "All", activeDirection = null, directionOffset = 0, expandAssets = false, expandFonts = false;
 
 function node(tag, className = "", value) {
@@ -28,7 +28,7 @@ function fontCard(font) {
   head.append(node("h3", "", font.name), link("Font page ↗", font.url));
   const meta = node("div", "res-font-meta");
   meta.append(node("span", "", font.style), node("span", "", font.source));
-  meta.append(node("span", font.licenseStatus === "Open-source font" ? "" : "res-check", font.licenseStatus));
+  meta.append(node("span", "", font.licenseStatus));
   card.append(head, meta);
   return card;
 }
@@ -55,7 +55,7 @@ function assetCard(asset) {
   actions.append(link("Visit original ↗", asset.link), link("License / terms ↗", asset.licenseUrl));
   const details = node("details", "res-asset-details");
   details.append(node("summary", "", "Use & restrictions"));
-  details.append(node("p", "", asset.workflow || asset.capcut), node("p", "res-asset-caution", asset.caveat), node("p", "res-asset-date", asset.publisher + " · reviewed " + asset.checkedOn));
+  details.append(node("p", "", asset.workflow), node("p", "res-asset-caution", asset.caveat), node("p", "res-asset-date", asset.publisher + " · reviewed " + asset.checkedOn));
   card.append(topline, info, pills, actions, details);
   return card;
 }

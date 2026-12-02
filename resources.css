@@ -57,7 +57,6 @@
 .res-font-card a:hover{text-decoration:underline}
 .res-font-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:10px;color:#627467}
 .res-font-meta span{border-radius:3px;padding:2px 6px;background:#edf3e8}
-.res-font-meta span.res-check{background:#fbf4e3;color:#6a5f40}
 .res-empty{border:1px dashed #cdd7ca;border-radius:8px;text-align:center;padding:50px 20px;margin-top:20px}
 .res-empty strong{font-size:17px}
 .res-empty p{font-size:12px;color:#53655b}
