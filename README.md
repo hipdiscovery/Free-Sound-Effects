@@ -52,7 +52,7 @@ npm test
 npm run serve
 ```
 
-Open http://127.0.0.1:8097. Use an HTTP server rather than opening the HTML file directly. Validation also checks the external resource catalog's IDs, links and license labels. Audio validation verifies original file hashes, license evidence records, exact duplicate prevention, safe catalog paths, audio metadata and full audio-file coverage. Seven negative fixtures check failure handling. Perceptual duplicates and rights ownership need human review.
+Open http://127.0.0.1:8097. Use an HTTP server rather than opening the HTML file directly. Validation also checks the external resource catalog's IDs, links and license labels. Audio validation verifies original file hashes, license evidence records, exact duplicate prevention, safe catalog paths, audio metadata and full audio-file coverage. Negative fixtures for each validator check failure handling. Perceptual duplicates and rights ownership need human review.
 
 ## Hosting and licenses
 
